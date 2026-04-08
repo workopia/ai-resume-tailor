@@ -1,8 +1,8 @@
-# Workopia Tailor
+# AI Resume Tailor
 
-**Free, open-source AI resume tailoring.** Paste your resume + a job description, and GPT rewrites your bullets, skills, and summary to match ATS keywords.
+**Free, open-source AI resume tailor.** Automatically rewrite your resume to match any job description — ATS keyword optimization, skill matching, and bullet rewriting powered by GPT.
 
-> **Don't want to self-host?** Use [workopia.io](https://workopia.io/pricing) for instant access — no setup, no API key needed. Premium includes unlimited tailoring, cover letter generation, and ATS scoring.
+> **Don't want to self-host?** Use [workopia.io](https://workopia.io/pricing) for instant access — no setup, no API key needed. Premium includes unlimited auto resume tailoring, cover letter generation, and ATS scoring.
 
 ---
 
@@ -35,8 +35,8 @@ MCP endpoint: `https://workopia.io/api/mcp-gpt` (no API key for base features)
 ## Self-Host (Requires OpenAI API Key)
 
 ```bash
-git clone https://github.com/Shuangshuang007/workopia-tailor.git
-cd workopia-tailor
+git clone https://github.com/workopia/ai-resume-tailor.git
+cd ai-resume-tailor
 npm install
 ```
 
@@ -110,7 +110,7 @@ Returns the tailored resume JSON with rewritten bullets and merged skills.
 
 | Product | What | Price |
 |---------|------|-------|
-| **workopia-tailor** (this repo) | Self-hosted resume tailoring | Free (MIT) + your OpenAI costs |
+| **ai-resume-tailor** (this repo) | Self-hosted auto resume tailoring | Free (MIT) + your OpenAI costs |
 | **[Workopia Base](https://workopia.io)** | Job search + career advice via MCP | Free |
 | **[Workopia Premium](https://workopia.io/pricing)** | Unlimited tailor + cover letters + ATS scoring | $9.9/mo |
 | **Workopia Max** | Enterprise: batch tailor, ATS source data, auto-apply | Custom |

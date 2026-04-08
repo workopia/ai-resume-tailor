@@ -1,7 +1,12 @@
 {
-  "name": "workopia-tailor",
+  "name": "ai-resume-tailor",
   "version": "1.0.0",
-  "description": "Open source AI resume tailoring — match your resume to any job description for ATS optimization",
+  "description": "Free, open-source AI resume tailor — automatically rewrite your resume to match any job description for ATS optimization",
+  "keywords": [
+    "ai", "resume", "tailor", "ats", "job-search", "cover-letter",
+    "resume-builder", "auto-apply", "mcp", "career", "job-description",
+    "gpt", "openai", "resume-optimizer"
+  ],
   "license": "MIT",
   "scripts": {
     "dev": "next dev",

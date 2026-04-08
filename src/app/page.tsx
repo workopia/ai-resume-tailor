@@ -84,7 +84,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Sparkles className="w-5 h-5 text-blue-600" />
-            <h1 className="text-xl font-bold">Workopia Tailor</h1>
+            <h1 className="text-xl font-bold">AI Resume Tailor</h1>
             <span className="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-medium">
               Open Source
             </span>
