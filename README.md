@@ -1,5 +1,7 @@
 # AI Resume Tailor
 
+[![ai-resume-tailor MCP server](https://glama.ai/mcp/servers/workopia/ai-resume-tailor/badges/score.svg)](https://glama.ai/mcp/servers/workopia/ai-resume-tailor)
+
 **Free, open-source AI resume tailor.** Automatically rewrite your resume to match any job description — ATS keyword optimization, skill matching, and bullet rewriting powered by GPT.
 
 > **Don't want to self-host?** Use [workopia.io](https://workopia.io/pricing) for instant access — no setup, no API key needed. Premium includes unlimited auto resume tailoring, cover letter generation, and ATS scoring.
